@@ -10,7 +10,8 @@ metadata:
 spec:
   containers:
     - name: webcon
-      image: ramasamy123/jewellery:v1
+      # image: ramasamy123/jewellery:v1
+      image: ramasamy123/wavecafe:v1
       imagePullPolicy: Always
       ports:
         - containerPort: 80
